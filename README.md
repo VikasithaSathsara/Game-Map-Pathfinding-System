@@ -47,6 +47,8 @@ The theoretical time complexity was approximated as **O(E log N)**, where N repr
 
 Actual computational performance depends on map complexity, heuristic effectiveness, obstacle distribution, and the positions of the starting and finishing points.
 
+![System Workflow](output.png)
+
 ## Author
 
 **Vikasitha Sathsara Dambure Liyanage**
