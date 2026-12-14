@@ -46,3 +46,11 @@ One of the maze benchmark tests recorded an execution time of **6 milliseconds**
 The theoretical time complexity was approximated as **O(E log N)**, where N represents the total number of cells in the grid and E represents the number of cells explored during the search process.
 
 Actual computational performance depends on map complexity, heuristic effectiveness, obstacle distribution, and the positions of the starting and finishing points.
+
+## Author
+
+**Vikasitha Sathsara Dambure Liyanage**
+
+BSc (Hons) Computer Science
+
+University of Westminster
